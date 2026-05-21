@@ -1,0 +1,11 @@
+**/.git
+**/.vs
+**/bin
+**/obj
+**/out
+**/.idea
+**/.vscode
+**/node_modules
+**/*.md
+!README.md
+tests/

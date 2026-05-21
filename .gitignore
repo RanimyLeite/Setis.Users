@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+out/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Docker
+postgres_data/
